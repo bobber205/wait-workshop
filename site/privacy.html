@@ -15,17 +15,14 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="/" class="brand">
-        <img src="img/logo-mark.png" alt="" class="brand-mark" width="38" height="38">
-        <span class="brand-text">
-          <span class="brand-name">Wait Workshop</span>
-          <span class="brand-sub">Camas, WA · Est. 2026</span>
-        </span>
+        <img src="img/logo-mark.png" alt="" class="brand-mark" width="28" height="28">
+        <span>Wait Workshop</span>
       </a>
       <nav class="primary-nav" aria-label="Primary">
         <ul>
           <li><a href="/">Home</a></li>
           <li><a href="/#apps">Apps</a></li>
-          <li><a href="/#garage">The Garage</a></li>
+          <li><a href="/#about">About</a></li>
           <li><a href="privacy.html" aria-current="page">Privacy</a></li>
         </ul>
       </nav>
@@ -35,56 +32,37 @@
   <main id="main-content" tabindex="-1" class="prose-page">
     <div class="container">
       <article class="prose-card">
-        <h1>Wait Workshop Privacy Policy</h1>
-        <p class="prose-meta">Effective Date: December 23, 2026 · Applies to PaneShift, PasteDeck &amp; wait-workshop</p>
+        <h1>Privacy Policy</h1>
+        <p class="prose-meta">Effective December 23, 2026 · PaneShift, PasteDeck &amp; Wait Workshop</p>
 
         <p>
           <strong>Wait Workshop does not collect, store externally, transmit, sell, or share any personal data.</strong>
-          Every Mac app we ship is built to run 100% locally on your Mac with zero analytics, zero crash-reporting SDKs,
-          zero advertising trackers, and zero third-party dependencies.
+          Every app runs locally on your Mac with no analytics, no crash-reporting SDKs, no ads, and no third-party dependencies.
         </p>
 
         <h2 id="paneshift">PaneShift</h2>
         <ul>
-          <li><strong>Zero network access:</strong> PaneShift ships with zero App Sandbox network entitlements and never connects to the internet.</li>
-          <li><strong>Local settings only:</strong> Custom shortcuts, window gap, width cycles, and behavior preferences stay strictly in local macOS <code>UserDefaults</code>.</li>
-          <li><strong>Shortcuts Events automation:</strong> Used solely on-device to pass the frontmost app name and numeric target coordinates (<code>x, y, w, h</code>) to the bundled <em>PaneShift Move</em> Shortcut inside the App Sandbox.</li>
+          <li><strong>Zero network access:</strong> Ships with no network entitlements and never connects to the internet.</li>
+          <li><strong>Local settings only:</strong> Shortcuts and preferences stay in local macOS <code>UserDefaults</code>.</li>
+          <li><strong>Shortcuts Events automation:</strong> Used locally to pass the frontmost app name and numeric window coordinates (<code>x, y, w, h</code>) to the bundled <em>PaneShift Move</em> Shortcut inside the App Sandbox.</li>
         </ul>
 
         <h2 id="pastedeck">PasteDeck</h2>
         <ul>
-          <li><strong>100% local SQLite storage:</strong> Clipboard history, Pinboards, screenshots, and OCR text stay strictly inside your local Application Support folder on your Mac.</li>
-          <li><strong>On-device Vision OCR:</strong> Screenshot text recognition runs locally using Apple's Vision framework in an out-of-process helper — nothing ever leaves your Mac.</li>
-          <li><strong>Password manager protection:</strong> Concealed and transient clipboard items, plus known password managers (1Password, Bitwarden, Apple Passwords), are ignored automatically.</li>
+          <li><strong>Local SQLite storage:</strong> Clipboard history, Pinboards, screenshots, and OCR text stay inside your local Application Support folder.</li>
+          <li><strong>On-device Vision OCR:</strong> Screenshot text recognition runs locally using Apple's Vision framework — nothing leaves your Mac.</li>
+          <li><strong>Password managers ignored:</strong> Concealed/transient clipboard items and known password managers (1Password, Bitwarden, Apple Passwords) are skipped automatically.</li>
         </ul>
 
-        <h2>Support &amp; Contact</h2>
+        <h2>Contact</h2>
         <p>
-          Questions or bug reports? Open an issue on
-          <a href="https://github.com/bobber205/paneshift/issues">PaneShift GitHub</a>,
+          Open an issue on
+          <a href="https://github.com/bobber205/paneshift/issues">PaneShift GitHub</a> or
           <a href="https://github.com/bobber205/wait-paste/issues">PasteDeck GitHub</a>,
-          or reach out through the Mac App Store support link.
+          or use the Mac App Store support link.
         </p>
       </article>
     </div>
   </main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div class="footer-brand">
-        <img src="img/logo-mark.png" alt="" width="34" height="34" loading="lazy">
-        <div>
-          <strong>Wait Workshop</strong>
-          <span>Hand-built native Mac software · Camas, WA · © 2026 Alex Wait</span>
-        </div>
-      </div>
-      <nav class="footer-links" aria-label="Footer">
-        <a href="/">Home</a>
-        <a href="/#apps">Apps</a>
-        <a href="https://wait-home.bobber205.workers.dev">Wait Weekly</a>
-        <a href="https://github.com/bobber205">GitHub</a>
-      </nav>
-    </div>
-  </footer>
 </body>
 </html>

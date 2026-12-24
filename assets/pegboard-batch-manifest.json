@@ -1,0 +1,107 @@
+{
+  "model": "gemini-nano-banana-3",
+  "style": "Style: refined, understated, realistic-tactile product photography and minimalist modern web design (not cartoony, not cluttered, zero marketing hype), crisp typography, natural studio lighting, zero watermarks.",
+  "chroma": false,
+  "rawDir": "raw-pegboard",
+  "outDir": "concepts-pegboard",
+  "format": "png",
+  "assets": [
+    {
+      "name": "pegboard-1-warm-birch-minimal",
+      "style": "Style: high-resolution minimalist modern macOS indie developer website screenshot on a clean browser frame, tactile photorealistic pale birchwood pegboard hero (NOT cartoony), soft natural daylight, Dieter Rams / Teenage Engineering restraint, crisp clean sans-serif typography, zero marketing fluff, zero watermarks.",
+      "prompt": "Minimalist website hero mockup for 'Wait Workshop'. Quiet top bar with a tiny geometric W mark on the left, 'Wait Workshop', and two subtle links ('Apps', 'Privacy'). Centerpiece hero fills most of the viewport: a photorealistic, softly lit pale birchwood perforated pegboard mounted cleanly on a warm off-white wall. Hanging neatly in a single centered horizontal row on minimalist brushed-steel pegboard hooks are the 4 exact Mac app icons from the reference images — rendered as tactile, slightly dimensional matte-and-glass physical tiles with subtle realistic shadows on the birch pegboard: PaneShift (cobalt split pane), PasteDeck (blue clipboard deck), ShutterLock (camera lens), and TuskQL (elephant/database). Small quiet clean labels below each icon ('PaneShift', 'PasteDeck', 'ShutterLock', 'TuskQL'). Zero slogans, zero marketing badges, calm, authentic, not cartoony.",
+      "references": [
+        "../site/img/app-paneshift.png",
+        "../site/img/app-pastedeck.png",
+        "../site/img/app-shutterlock.png",
+        "../site/img/app-tuskql.png"
+      ],
+      "aspectRatio": "16:9",
+      "resolution": "1K",
+      "mode": "full",
+      "chroma": false,
+      "frames": 1,
+      "height": 720
+    },
+    {
+      "name": "pegboard-2-matte-charcoal-studio",
+      "style": "Style: high-resolution minimalist dark-mode indie Mac software website mockup, photorealistic matte dark-graphite anodized metal pegboard with subtle soft overhead studio light (NOT cartoony), quiet refined typography, Panic / Linear / industrial-design aesthetic, zero marketing hype, zero watermarks.",
+      "prompt": "Minimalist website hero mockup for 'Wait Workshop' using a sleek architectural dark-graphite perforated metal pegboard. Quiet top navigation: small W mark + 'Wait Workshop' on left, 'Privacy' on right. Centerpiece: a wide photorealistic matte charcoal metal pegboard with evenly spaced subtle circular peg holes and soft directional studio light from above. Hanging cleanly across the center on slim dark-steel hooks are the 4 exact colorful Mac app icons from the reference images (PaneShift, PasteDeck, ShutterLock, TuskQL) looking like precision tactile hardware tiles that pop vividly against the calm dark pegboard, with crisp understated white captions underneath each ('PaneShift', 'PasteDeck', 'ShutterLock · In progress', 'TuskQL · In progress'). One quiet line underneath the board: 'Small Mac utilities by Alex Wait.' Zero hype, not cartoony.",
+      "references": [
+        "../site/img/app-paneshift.png",
+        "../site/img/app-pastedeck.png",
+        "../site/img/app-shutterlock.png",
+        "../site/img/app-tuskql.png"
+      ],
+      "aspectRatio": "16:9",
+      "resolution": "1K",
+      "mode": "full",
+      "chroma": false,
+      "frames": 1,
+      "height": 720
+    },
+    {
+      "name": "pegboard-3-offwhite-skadis-grid",
+      "style": "Style: crisp Scandinavian architectural product photography website hero mockup, matte warm off-white perforated pegboard (subtle soft shadows inside each slot/hole, NOT cartoony), airy gallery-like whitespace, clean modern Swiss sans-serif typography, zero marketing fluff, zero watermarks.",
+      "prompt": "Minimalist website hero mockup for 'Wait Workshop'. Clean matte warm off-white perforated pegboard panel framed neatly inside a bright minimalist webpage. Hanging in a single tidy centered row on sleek brushed-aluminum hooks are the 4 exact Mac app icons from the reference images (PaneShift, PasteDeck, ShutterLock, TuskQL) rendered as realistic tactile enamel/glass tiles casting soft natural daylight shadows on the off-white pegboard. On the far edge of the board hangs a single understated small stainless steel ruler to quietly anchor the pegboard metaphor without clutter or cartooniness. Minimal header 'Wait Workshop' at top and quiet clean app names beneath each hanging icon. Ultra-restrained, tasteful, real-world craft feel.",
+      "references": [
+        "../site/img/app-paneshift.png",
+        "../site/img/app-pastedeck.png",
+        "../site/img/app-shutterlock.png",
+        "../site/img/app-tuskql.png"
+      ],
+      "aspectRatio": "16:9",
+      "resolution": "1K",
+      "mode": "full",
+      "chroma": false,
+      "frames": 1,
+      "height": 720
+    },
+    {
+      "name": "pegboard-4-fullpage-layout",
+      "style": "Style: full-page modern minimalist indie software website design mockup, clean warm off-white page, photorealistic pale birchwood pegboard hero (NOT cartoony), restrained editorial typography, generous whitespace, zero marketing clichés, zero watermarks.",
+      "prompt": "Full-page website layout mockup for 'Wait Workshop' showing the entire simple vertical flow. Top: minimal header ('Wait Workshop') above a clean, realistic pale birchwood pegboard panel where the 4 exact app icons from the first four reference images (PaneShift, PasteDeck, ShutterLock, TuskQL) hang neatly on brushed steel hooks like physical tools, with quiet names underneath. Middle: clean, sparse 2x2 grid of short plain-English 2-sentence blurbs for each app (no buzzwords, no loud CTA buttons, just clean text and subtle 'Mac App Store' links). Bottom: a compact quiet 'About' section with a small circular natural headshot of the man from the fifth reference photo wearing a relaxed, subtle friendly smile (not smug), next to a short 2-sentence bio ('Hi, I'm Alex Wait. I build small, fast Mac apps in Camas, WA.'). Simple, human, grounded, zero corporate or AI-marketing fluff.",
+      "references": [
+        "../site/img/app-paneshift.png",
+        "../site/img/app-pastedeck.png",
+        "../site/img/app-shutterlock.png",
+        "../site/img/app-tuskql.png",
+        "refs/alex-photo.jpg"
+      ],
+      "aspectRatio": "4:3",
+      "resolution": "1K",
+      "mode": "full",
+      "chroma": false,
+      "frames": 1,
+      "height": 768
+    },
+    {
+      "name": "portrait-1-natural-photo",
+      "style": "Style: authentic, natural editorial portrait photography, soft diffused daylight from a side window, shallow depth of field, warm neutral minimal interior background, candid and approachable, zero filters or artificial gloss, zero watermarks.",
+      "prompt": "Natural, understated portrait photograph of the exact man from the reference photo (keep his exact facial features, short brown hair swept slightly to the side, light blue-gray eyes, freckles, short trimmed mustache and chin beard). Adjust his expression from a smirk to a relaxed, genuine, subtle closed-mouth smile — warm, friendly, and unpretentious (not smug). Dressed in a clean simple dark-navy casual crewneck t-shirt or heather charcoal shirt, framed from chest up against a soft, softly blurred warm off-white/light-oak wall. Looks like a real, friendly indie Mac developer's 'About' photo.",
+      "references": [
+        "refs/alex-photo.jpg"
+      ],
+      "aspectRatio": "1:1",
+      "resolution": "1K",
+      "mode": "full",
+      "chroma": false,
+      "frames": 1,
+      "height": 512
+    },
+    {
+      "name": "portrait-2-subtle-editorial",
+      "style": "Style: refined, grounded realistic editorial portrait (subtle matte print photography aesthetic with gentle film grain, NOT cartoony), soft natural window light, quiet warm neutral background, zero watermarks.",
+      "prompt": "Clean, grounded editorial headshot portrait of the exact man from the reference photo (preserving his exact face, hair, blue-gray eyes, and short beard/mustache) with a calm, genuine, subtle smile (relaxed and friendly, not smug), wearing a simple clean slate-blue casual button-down shirt, softly lit against a quiet warm light-gray background. Centered composition suitable for a small circular 'Who am I' avatar at the bottom of a minimalist software website.",
+      "references": [
+        "refs/alex-photo.jpg"
+      ],
+      "aspectRatio": "1:1",
+      "resolution": "1K",
+      "mode": "full",
+      "chroma": false,
+      "frames": 1,
+      "height": 512
+    }
+  ]
+}

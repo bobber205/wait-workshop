@@ -2,5 +2,8 @@
 .banana-batch-*
 assets/raw/
 assets/concepts/
+assets/raw-pegboard/
+assets/concepts-pegboard/
+assets/refs/
 node_modules/
 .secrets/
