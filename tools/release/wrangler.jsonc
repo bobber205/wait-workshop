@@ -5,6 +5,10 @@
   "workers_dev": true,
   "preview_urls": false,
   "send_metrics": false,
+  "routes": [
+    { "pattern": "waitworkshop.com", "custom_domain": true },
+    { "pattern": "www.waitworkshop.com", "custom_domain": true }
+  ],
   "assets": {
     "directory": "../../site"
   }

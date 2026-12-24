@@ -6,7 +6,7 @@ set -euo pipefail
 cd "$(dirname "$0")"
 ACCOUNT_ID=cd5dfe8f102af40dd24fa108fb53649e
 PROFILE=bobber205-workers
-URL=https://wait-workshop.bobber205.workers.dev
+URL=https://waitworkshop.com
 
 TOKEN_FILE="${WAIT_WORKSHOP_CLOUDFLARE_TOKEN_FILE:-$PWD/.secrets/cloudflare-api-token}"
 if [[ ! -f "$TOKEN_FILE" && -f "$PWD/../wait-home/.secrets/cloudflare-api-token" ]]; then

@@ -24,8 +24,8 @@ updated: 2026-12-24
 - Update canonical/support links in `site/index.html`, `site/privacy.html`, and PaneShift/PasteDeck App Store Connect metadata to use `https://waitworkshop.com` and `support@waitworkshop.com`.
 
 ## Acceptance criteria
-- [ ] `waitworkshop.com` is registered on Cloudflare Registrar.
-- [ ] `https://waitworkshop.com` and `https://waitworkshop.com/privacy.html` serve the `wait-workshop` Worker over HTTPS with valid TLS.
+- [x] `waitworkshop.com` is registered on Cloudflare Registrar.
+- [x] `https://waitworkshop.com` and `https://waitworkshop.com/privacy.html` serve the `wait-workshop` Worker over HTTPS with valid TLS.
 - [ ] `support@waitworkshop.com` forwards cleanly via Cloudflare Email Routing to the feedback Gmail inbox (`WW-002`).
 - [ ] `tools/release/wrangler.jsonc`, `deploy`, and site links are updated and deployed cleanly.
 
