@@ -1,7 +1,7 @@
 const TOOLS = {
   paneshift: {
     name: 'PaneShift',
-    badge: '$2.99 once',
+    badge: '$2.99 · one-time for life',
     icon: 'img/app-paneshift.png',
     tagline: 'Keyboard-first window moving across monitors.',
     summary:
@@ -12,7 +12,7 @@ const TOOLS = {
       { label: 'Shortcuts', value: '⌃⌥ ← → ↑ ↓ C (customizable)' },
       { label: 'Edge sizing', value: 'Cycles ½, ⅓, and ⅔ widths' },
       { label: 'Requirements', value: 'macOS 13 Ventura or later' },
-      { label: 'Privacy', value: 'App Sandbox, zero network access' },
+      { label: 'Pricing', value: '$2.99 one-time for life — no subscriptions' },
     ],
     storeHref: '#TODO-mas-paneshift',
     storeLabel: 'Mac App Store (Coming Soon) →',
@@ -20,7 +20,7 @@ const TOOLS = {
   },
   pastedeck: {
     name: 'PasteDeck',
-    badge: '$14.99 once',
+    badge: '$14.99 · one-time for life',
     icon: 'img/app-pastedeck.png',
     tagline: 'Local clipboard shelf with Vision OCR and Paste Stack.',
     summary:
@@ -30,8 +30,8 @@ const TOOLS = {
     specs: [
       { label: 'Hotkey', value: '⇧⌘V global shelf' },
       { label: 'Image search', value: 'On-device Apple Vision OCR' },
-      { label: 'Storage', value: 'Local SQLite, zero third-party deps' },
       { label: 'Requirements', value: 'macOS 13 Ventura or later' },
+      { label: 'Pricing', value: '$14.99 one-time for life — no subscriptions' },
     ],
     storeHref: '#TODO-mas-pastedeck',
     storeLabel: 'Mac App Store (Coming Soon) →',
@@ -39,7 +39,7 @@ const TOOLS = {
   },
   shutterlock: {
     name: 'ShutterLock',
-    badge: 'In progress',
+    badge: 'In progress · one-time for life',
     icon: 'img/app-shutterlock.png',
     tagline: 'Native camera controls and GPU video tuning.',
     summary:
@@ -50,7 +50,7 @@ const TOOLS = {
       { label: 'Cameras', value: 'UVC USB webcams & built-in Mac cameras' },
       { label: 'Processing', value: 'Native GPU video pipeline' },
       { label: 'Requirements', value: 'macOS 14 Sonoma or later' },
-      { label: 'Distribution', value: 'Mac App Store (planned)' },
+      { label: 'Pricing', value: 'One-time purchase for life — no subscriptions' },
     ],
     storeHref: '#TODO-mas-shutterlock',
     storeLabel: 'Mac App Store (Coming Soon) →',
@@ -58,7 +58,7 @@ const TOOLS = {
   },
   tuskql: {
     name: 'TuskQL',
-    badge: 'In progress',
+    badge: 'In progress · one-time for life',
     icon: 'img/app-tuskql.png',
     tagline: 'Fast, native macOS PostgreSQL client.',
     summary:
@@ -67,9 +67,9 @@ const TOOLS = {
     screenshotNote: 'In progress — screenshots coming soon',
     specs: [
       { label: 'Credentials', value: 'macOS Keychain integration' },
-      { label: 'History', value: 'Automatic local query log' },
       { label: 'Exports', value: 'Streaming CSV and SQL' },
       { label: 'Requirements', value: 'macOS 14 Sonoma or later' },
+      { label: 'Pricing', value: 'One-time purchase for life — no subscriptions' },
     ],
     storeHref: '#TODO-mas-tuskql',
     storeLabel: 'Mac App Store (Coming Soon) →',
