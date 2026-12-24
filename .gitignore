@@ -1,0 +1,6 @@
+.DS_Store
+.banana-batch-*
+assets/raw/
+assets/concepts/
+node_modules/
+.secrets/

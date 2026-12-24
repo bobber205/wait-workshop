@@ -1,0 +1,98 @@
+{
+  "model": "gemini-nano-banana-3",
+  "style": "Style: crisp, high-resolution modern vintage-craft editorial illustration and graphic design, clean geometry, warm authentic American workshop aesthetic, zero watermarks, zero blurry gibberish.",
+  "chroma": false,
+  "rawDir": "raw",
+  "outDir": "concepts",
+  "format": "png",
+  "assets": [
+    {
+      "name": "logo-1-workshirt-patch",
+      "style": "Style: clean vector graphic design of a classic embroidered vintage service-shop oval work-shirt patch badge centered on a warm cream background (#FAF6EE), crisp stitched border detail, deep workwear navy (#14213D), cream, and vibrant cobalt-blue (#2563EB) accents, ultra-legible bold typography, zero watermarks.",
+      "prompt": "Design a charming, authentic vintage oval service-shop work-shirt patch logo for 'WAIT WORKSHOP', a one-man indie Mac software studio. Inside a bold stitched deep-navy oval border with warm cream interior, display clean bold uppercase block lettering 'WAIT WORKSHOP' across the center, with a neat minimalist icon above combining a sleek Mac window pane and a precision carpenter's square, and small clean arched sub-text below reading 'HONEST MAC SOFTWARE'. Clean, iconic, balanced, timeless hardware-shop pride.",
+      "aspectRatio": "1:1",
+      "resolution": "1K",
+      "mode": "full",
+      "chroma": false,
+      "frames": 1,
+      "height": 512
+    },
+    {
+      "name": "logo-2-workbench-crest",
+      "style": "Style: crisp flat heritage craftsman circular stamp emblem centered on a warm off-white paper background (#FAF6EE), deep slate-navy (#14213D) and clean electric-cobalt (#2563EB) two-color ink print aesthetic, razor-sharp vector linework, legible typography, zero watermarks.",
+      "prompt": "Design a clean circular heritage workshop crest logo for 'WAIT WORKSHOP'. Outer double ring contains clean uppercase sans-serif lettering 'WAIT WORKSHOP' at top and 'CAMAS, WA · EST. 2026' at bottom separated by two tiny stars. Center emblem shows a minimalist stylized aluminum Mac display sitting neatly on a clean workbench line with subtle precision caliper / window-grid geometry in cobalt blue and deep navy. Crisp, trustworthy, independent craftsman feel.",
+      "aspectRatio": "1:1",
+      "resolution": "1K",
+      "mode": "full",
+      "chroma": false,
+      "frames": 1,
+      "height": 512
+    },
+    {
+      "name": "logo-3-enamel-shop-sign",
+      "style": "Style: crisp modern flat vector emblem inspired by vintage porcelain-enamel garage signs, centered on a soft neutral cream backdrop (#FAF6EE), rich navy (#132238), warm cream (#FFFDF8), cobalt sky blue (#2563EB), and subtle brass-gold (#D97706) pinline accent, razor-sharp typography, zero watermarks.",
+      "prompt": "Design a bold vintage porcelain-enamel garage sign logo for 'WAIT WORKSHOP'. Rounded-corner horizontal shield plaque in deep navy with a crisp cream inner pinstripe border. Bold clean geometric lettering 'WAIT' large on top and 'WORKSHOP' neatly beneath in crisp tracked capitals, crowned by a tiny clean cobalt-blue flame-and-window-grid mark symbolizing clean-running native Mac software. Warm, reliable, zero corporate gloss.",
+      "aspectRatio": "1:1",
+      "resolution": "1K",
+      "mode": "full",
+      "chroma": false,
+      "frames": 1,
+      "height": 512
+    },
+    {
+      "name": "logo-4-modern-w-mark",
+      "style": "Style: ultra-clean minimalist geometric brand mark centered on a warm cream background (#FAF6EE), crisp Apple-grade vector simplicity, deep slate navy (#0F172A) and luminous cobalt blue (#2563EB), zero text, zero watermarks.",
+      "prompt": "Design a timeless minimalist geometric monogram emblem for 'Wait Workshop', a boutique indie macOS software workshop. Inside a clean rounded shop-tag square frame, form a bold stylized letter 'W' constructed from two crisp interlocking precision carpenter-squares and tiled Mac window panes, rendered in deep navy and vibrant cobalt blue with subtle crisp negative space. Zero text, zero letters besides the abstract W mark, unmistakably legible from 16px favicon to website header.",
+      "aspectRatio": "1:1",
+      "resolution": "1K",
+      "mode": "full",
+      "chroma": false,
+      "frames": 1,
+      "height": 512
+    },
+    {
+      "name": "hero-1-tidy-garage-workbench",
+      "style": "Style: warm, charming mid-century modern editorial vector illustration (inspired by classic American print illustration and clean indie software websites), rich warm cream, cedar wood, deep navy, and crisp cobalt-blue accents, clean crisp lines, inviting golden-hour lighting, zero text, zero watermarks.",
+      "prompt": "Wide editorial hero illustration of an immaculately tidy suburban garage workshop at golden hour. Against a neat pegboard wall where wrenches, screwdrivers, a carpenter's square, and clamps hang in exact size order, sits a solid warm butcher-block wooden workbench. On the workbench sits a sleek modern silver MacBook Pro displaying a crisp minimalist blue window-snapping layout, next to a classic ceramic coffee mug, a small spiral engineering notebook, and a brass caliper. Warm overhead metal shop lamp casting a cozy glow; open garage window showing quiet Pacific Northwest evergreens outside. Calm, honest, hand-built craft vibe, zero text.",
+      "aspectRatio": "16:9",
+      "resolution": "1K",
+      "mode": "full",
+      "chroma": false,
+      "frames": 1,
+      "height": 720
+    },
+    {
+      "name": "hero-2-garage-craftsman",
+      "style": "Style: warm, friendly modern editorial character illustration in clean crisp vector-and-grain print style (100% original character design), warm cedar, workwear navy, clean cream, and cobalt-blue highlights, inviting honest Saturday-morning atmosphere, zero text, zero watermarks.",
+      "prompt": "Editorial website hero illustration of a friendly, proud everyday suburban dad craftsman in his late 30s (100% original character: neat short brown hair, classic rectangular glasses, crisp light-blue button-up shirt with rolled sleeves and a heavy navy canvas workshop apron) standing cheerfully beside his spotless wooden garage workbench. On the workbench sits a modern silver Mac desktop display showing clean tiled blue software windows, beside a neatly arranged tool pegboard wall, a steel thermos mug, and a tiny tidy blue-flame camp burner heating a pour-over kettle. Warm morning sun streaming through the garage door onto a spotless concrete floor. Honest, dependable, zero-nonsense neighborhood craftsman cooking up great software, zero text.",
+      "aspectRatio": "16:9",
+      "resolution": "1K",
+      "mode": "full",
+      "chroma": false,
+      "frames": 1,
+      "height": 720
+    },
+    {
+      "name": "hero-3-overhead-workbench",
+      "style": "Style: crisp overhead flat-lay editorial illustration on warm natural butcher-block oak wood grain, clean geometric precision, soft studio directional shadows, workwear navy, brushed aluminum, brass, and cobalt-blue accents, zero text, zero watermarks.",
+      "prompt": "Clean overhead flat-lay illustration of a meticulous craftsman's garage workbench top: centered is an open silver Mac laptop displaying a crisp blue split-pane desktop UI, flanked symmetrically by a brass Vernier caliper, a wooden carpenter's ruler, neatly aligned precision screwdrivers, a graph-paper sketchbook with clean window-grid diagrams, a sharp mechanical pencil, and a deep-navy enamel coffee mug with gentle steam. Clean, organized, tactile indie Mac craftsmanship, zero text.",
+      "aspectRatio": "16:9",
+      "resolution": "1K",
+      "mode": "full",
+      "chroma": false,
+      "frames": 1,
+      "height": 720
+    },
+    {
+      "name": "seals-shop-standards",
+      "style": "Style: clean flat vector graphic design sheet on a solid warm cream background (#FAF6EE), crisp two-color vintage workshop rubber-stamp and enamel badge ink style in deep workwear navy (#14213D) and vibrant cobalt blue (#2563EB), razor-sharp legible uppercase typography, evenly spaced 2x2 grid with generous padding, zero watermarks.",
+      "prompt": "Design a crisp 2x2 grid of four distinct vintage-modern workshop quality guarantee badges for an indie Mac software shop on a flat warm cream background (#FAF6EE). Top-left circular stamp: 'PAID ONCE · NO SUBSCRIPTIONS' with a tiny coin/check mark. Top-right shield badge: '100% NATIVE SWIFT · ZERO BLOAT' with a clean lightning/gear mark. Bottom-left hexagonal seal: 'DATA NOT COLLECTED · 100% LOCAL' with a clean padlock icon. Bottom-right oval patch: 'HAND-BUILT IN A TIDY GARAGE' with a tiny carpenter-square icon. Ultra-crisp edges, clean typography, perfectly balanced spacing.",
+      "aspectRatio": "16:9",
+      "resolution": "1K",
+      "mode": "full",
+      "chroma": false,
+      "frames": 1,
+      "height": 720
+    }
+  ]
+}
