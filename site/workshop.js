@@ -1,0 +1,291 @@
+const TOOLS = {
+  paneshift: {
+    name: 'PaneShift',
+    badge: '$2.99 once',
+    icon: 'img/app-paneshift.png',
+    tagline: 'Keyboard-first window moving across monitors.',
+    summary:
+      'Move and snap the front window across displays with five shortcuts. Hitting an edge cycles ½, ⅓, and ⅔ widths, with configurable window gaps and a fully sandboxed Mac App Store build.',
+    screenshots: [],
+    screenshotNote: 'Screenshots coming soon — macOS Sequoia+',
+    specs: [
+      { label: 'Shortcuts', value: '⌃⌥ ← → ↑ ↓ C (customizable)' },
+      { label: 'Edge sizing', value: 'Cycles ½, ⅓, and ⅔ widths' },
+      { label: 'Privacy', value: 'App Sandbox, zero network access' },
+      { label: 'Pricing', value: '$2.99 once on the Mac App Store' },
+    ],
+    storeHref: '#TODO-mas-paneshift',
+    storeLabel: 'Mac App Store (Coming Soon) →',
+    privacyHref: 'privacy.html#paneshift',
+  },
+  pastedeck: {
+    name: 'PasteDeck',
+    badge: '$14.99 once',
+    icon: 'img/app-pastedeck.png',
+    tagline: 'Local clipboard shelf with Vision OCR and Paste Stack.',
+    summary:
+      'Opens anywhere with ⇧⌘V, keeps a searchable history of text and screenshots, indexes text inside images using on-device Apple Vision OCR, and lets you queue items with Paste Stack.',
+    screenshots: [],
+    screenshotNote: 'Screenshots coming soon — macOS Sequoia+',
+    specs: [
+      { label: 'Hotkey', value: '⇧⌘V global shelf' },
+      { label: 'Image search', value: 'On-device Apple Vision OCR' },
+      { label: 'Storage', value: 'Local SQLite, zero third-party deps' },
+      { label: 'Pricing', value: '$14.99 once on the Mac App Store' },
+    ],
+    storeHref: '#TODO-mas-pastedeck',
+    storeLabel: 'Mac App Store (Coming Soon) →',
+    privacyHref: 'privacy.html#pastedeck',
+  },
+  shutterlock: {
+    name: 'ShutterLock',
+    badge: 'In progress',
+    icon: 'img/app-shutterlock.png',
+    tagline: 'Native camera controls and GPU video tuning.',
+    summary:
+      'Dial in exposure, white balance, focus, and GPU image adjustments for UVC webcams and built-in Mac cameras without heavy background suites.',
+    screenshots: [],
+    screenshotNote: 'In progress — screenshots coming soon',
+    specs: [
+      { label: 'Cameras', value: 'UVC USB webcams & built-in Mac cameras' },
+      { label: 'Processing', value: 'Native GPU video pipeline' },
+      { label: 'Status', value: 'In active development' },
+      { label: 'Distribution', value: 'Mac App Store (planned)' },
+    ],
+    storeHref: '#TODO-mas-shutterlock',
+    storeLabel: 'Mac App Store (Coming Soon) →',
+    privacyHref: '',
+  },
+  tuskql: {
+    name: 'TuskQL',
+    badge: 'In progress',
+    icon: 'img/app-tuskql.png',
+    tagline: 'Fast, native macOS PostgreSQL client.',
+    summary:
+      'Connects cleanly with macOS Keychain credentials, keeps automatic query history, and streams large CSV and SQL exports without choking memory.',
+    screenshots: [],
+    screenshotNote: 'In progress — screenshots coming soon',
+    specs: [
+      { label: 'Credentials', value: 'macOS Keychain integration' },
+      { label: 'History', value: 'Automatic local query log' },
+      { label: 'Exports', value: 'Streaming CSV and SQL' },
+      { label: 'Distribution', value: 'Mac App Store (planned)' },
+    ],
+    storeHref: '#TODO-mas-tuskql',
+    storeLabel: 'Mac App Store (Coming Soon) →',
+    privacyHref: '',
+  },
+};
+
+const dialog = document.getElementById('tool-bench');
+
+if (dialog) {
+  const iconEl = document.getElementById('bench-icon');
+  const titleEl = document.getElementById('bench-title');
+  const badgeEl = document.getElementById('bench-badge');
+  const taglineEl = document.getElementById('bench-tagline');
+  const galleryEl = document.getElementById('bench-gallery');
+  const summaryEl = document.getElementById('bench-summary');
+  const specsEl = document.getElementById('bench-specs');
+  const storeEl = document.getElementById('bench-store');
+  const privacyEl = document.getElementById('bench-privacy');
+
+  let activeToolId = null;
+  let supportsDisplayTransition;
+
+  function canTransitionDisplay() {
+    if (supportsDisplayTransition !== undefined) return supportsDisplayTransition;
+    if (!window.CSS?.supports?.('transition-behavior', 'allow-discrete') || !document.body) {
+      return false;
+    }
+    const probe = document.createElement('div');
+    probe.style.cssText = 'transition: display 1s allow-discrete !important; display: block;';
+    document.body.appendChild(probe);
+    getComputedStyle(probe).display;
+    probe.style.display = 'none';
+    supportsDisplayTransition = getComputedStyle(probe).display === 'block';
+    probe.remove();
+    return supportsDisplayTransition;
+  }
+
+  function supportsTopLayerExit() {
+    return window.CSS?.supports?.('overlay', 'auto') && canTransitionDisplay();
+  }
+
+  function setOffBoard(toolId) {
+    for (const slot of document.querySelectorAll('.tool-slot[data-off-board="true"]')) {
+      slot.removeAttribute('data-off-board');
+    }
+    if (toolId) {
+      const slot = document.querySelector(`.tool-slot[data-slot="${toolId}"]`);
+      if (slot) slot.setAttribute('data-off-board', 'true');
+    }
+  }
+
+  function renderGallery(tool) {
+    galleryEl.textContent = '';
+
+    if (tool.screenshots.length > 0) {
+      const frame = document.createElement('figure');
+      frame.className = 'bench-shot-frame';
+
+      const img = document.createElement('img');
+      img.src = tool.screenshots[0].src;
+      img.alt = tool.screenshots[0].alt;
+      img.className = 'bench-shot-img';
+      frame.appendChild(img);
+
+      if (tool.screenshots[0].caption) {
+        const cap = document.createElement('figcaption');
+        cap.className = 'bench-shot-caption';
+        cap.textContent = tool.screenshots[0].caption;
+        frame.appendChild(cap);
+      }
+
+      galleryEl.appendChild(frame);
+
+      if (tool.screenshots.length > 1) {
+        const thumbs = document.createElement('div');
+        thumbs.className = 'bench-thumbs';
+        tool.screenshots.forEach((shot, index) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'bench-thumb';
+          btn.setAttribute('aria-pressed', index === 0 ? 'true' : 'false');
+          btn.textContent = shot.label || `View ${index + 1}`;
+          btn.addEventListener('click', () => {
+            img.src = shot.src;
+            img.alt = shot.alt;
+            for (const sibling of thumbs.querySelectorAll('.bench-thumb')) {
+              sibling.setAttribute('aria-pressed', 'false');
+            }
+            btn.setAttribute('aria-pressed', 'true');
+          });
+          thumbs.appendChild(btn);
+        });
+        galleryEl.appendChild(thumbs);
+      }
+      return;
+    }
+
+    const empty = document.createElement('div');
+    empty.className = 'bench-shot-empty';
+    const dotRow = document.createElement('span');
+    dotRow.className = 'bench-window-dots';
+    dotRow.setAttribute('aria-hidden', 'true');
+    const note = document.createElement('span');
+    note.textContent = tool.screenshotNote;
+    empty.append(dotRow, note);
+    galleryEl.appendChild(empty);
+  }
+
+  function renderSpecs(specs) {
+    specsEl.textContent = '';
+    for (const item of specs) {
+      const row = document.createElement('div');
+      row.className = 'bench-spec-row';
+      const dt = document.createElement('dt');
+      dt.textContent = item.label;
+      const dd = document.createElement('dd');
+      dd.textContent = item.value;
+      row.append(dt, dd);
+      specsEl.appendChild(row);
+    }
+  }
+
+  function openTool(toolId) {
+    const tool = TOOLS[toolId];
+    if (!tool) return;
+
+    activeToolId = toolId;
+    iconEl.src = tool.icon;
+    titleEl.textContent = tool.name;
+    badgeEl.textContent = tool.badge;
+    taglineEl.textContent = tool.tagline;
+    summaryEl.textContent = tool.summary;
+    storeEl.href = tool.storeHref;
+    storeEl.textContent = tool.storeLabel;
+
+    if (tool.privacyHref) {
+      privacyEl.href = tool.privacyHref;
+      privacyEl.hidden = false;
+    } else {
+      privacyEl.hidden = true;
+    }
+
+    renderGallery(tool);
+    renderSpecs(tool.specs);
+    setOffBoard(toolId);
+
+    dialog.removeAttribute('data-closing');
+    if (!dialog.open) {
+      dialog.showModal();
+    }
+  }
+
+  async function closeBench() {
+    if (!dialog.open || dialog.hasAttribute('data-closing')) return;
+
+    if (!supportsTopLayerExit()) {
+      dialog.setAttribute('data-closing', '');
+      const animations = dialog.getAnimations({ subtree: true });
+      if (animations.length > 0) {
+        await Promise.race([
+          Promise.allSettled(animations.map((a) => a.finished)),
+          new Promise((resolve) => setTimeout(resolve, 600)),
+        ]);
+      }
+      if (!dialog.hasAttribute('data-closing')) return;
+      dialog.removeAttribute('data-closing');
+    }
+
+    dialog.close();
+  }
+
+  document.addEventListener('click', (event) => {
+    const trigger = event.target.closest('[data-tool]');
+    if (trigger) {
+      openTool(trigger.getAttribute('data-tool'));
+      return;
+    }
+    if (event.target.closest('[data-bench-close]')) {
+      closeBench();
+    }
+  });
+
+  dialog.addEventListener('cancel', (event) => {
+    if (!supportsTopLayerExit()) {
+      event.preventDefault();
+      closeBench();
+    }
+  });
+
+  dialog.addEventListener('close', () => {
+    dialog.returnValue = '';
+    activeToolId = null;
+    setOffBoard(null);
+  });
+
+  // Fallback for browsers without native closedby="any" (e.g. Safari)
+  if (!('closedBy' in HTMLDialogElement.prototype)) {
+    const isOutside = (event) => {
+      const rect = dialog.getBoundingClientRect();
+      return (
+        event.clientX < rect.left ||
+        event.clientX > rect.right ||
+        event.clientY < rect.top ||
+        event.clientY > rect.bottom
+      );
+    };
+    let pressedOutside = false;
+    dialog.addEventListener('pointerdown', (event) => {
+      pressedOutside = isOutside(event);
+    });
+    dialog.addEventListener('pointerup', (event) => {
+      if (pressedOutside && isOutside(event)) {
+        closeBench();
+      }
+      pressedOutside = false;
+    });
+  }
+}

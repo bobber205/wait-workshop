@@ -8,6 +8,7 @@
   <link rel="icon" type="image/png" sizes="64x64" href="img/favicon-64.png">
   <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
   <link rel="stylesheet" href="styles.css">
+  <script src="workshop.js" defer></script>
 </head>
 <body>
   <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
@@ -35,62 +36,70 @@
       <div class="pegboard">
         <div class="container">
           <ul class="pegboard-grid" role="list">
-            <li class="tool-slot">
-              <a href="#paneshift" class="tool-link">
+            <li class="tool-slot" data-slot="paneshift">
+              <button type="button" class="tool-trigger" data-tool="paneshift" aria-haspopup="dialog" aria-controls="tool-bench">
                 <span class="tool-hook" aria-hidden="true"></span>
+                <span class="tool-outline" aria-hidden="true"></span>
                 <span class="tool-tile">
-                  <img src="img/app-paneshift.png" alt="PaneShift" width="138" height="138" fetchpriority="high">
+                  <img src="img/app-paneshift.png" alt="" width="94" height="94" fetchpriority="high">
                 </span>
                 <span class="tool-name">PaneShift</span>
-              </a>
+              </button>
             </li>
 
-            <li class="tool-slot">
-              <a href="#pastedeck" class="tool-link">
+            <li class="tool-slot" data-slot="pastedeck">
+              <button type="button" class="tool-trigger" data-tool="pastedeck" aria-haspopup="dialog" aria-controls="tool-bench">
                 <span class="tool-hook" aria-hidden="true"></span>
+                <span class="tool-outline" aria-hidden="true"></span>
                 <span class="tool-tile">
-                  <img src="img/app-pastedeck.png" alt="PasteDeck" width="138" height="138" fetchpriority="high">
+                  <img src="img/app-pastedeck.png" alt="" width="94" height="94" fetchpriority="high">
                 </span>
                 <span class="tool-name">PasteDeck</span>
-              </a>
+              </button>
             </li>
 
-            <li class="tool-slot">
-              <a href="#shutterlock" class="tool-link">
+            <li class="tool-slot" data-slot="shutterlock">
+              <button type="button" class="tool-trigger" data-tool="shutterlock" aria-haspopup="dialog" aria-controls="tool-bench">
                 <span class="tool-hook" aria-hidden="true"></span>
+                <span class="tool-outline" aria-hidden="true"></span>
                 <span class="tool-tile">
-                  <img src="img/app-shutterlock.png" alt="ShutterLock" width="138" height="138">
+                  <img src="img/app-shutterlock.png" alt="" width="94" height="94">
                 </span>
                 <span class="tool-name">ShutterLock <span class="tool-status">· In progress</span></span>
-              </a>
+              </button>
             </li>
 
-            <li class="tool-slot">
-              <a href="#tuskql" class="tool-link">
+            <li class="tool-slot" data-slot="tuskql">
+              <button type="button" class="tool-trigger" data-tool="tuskql" aria-haspopup="dialog" aria-controls="tool-bench">
                 <span class="tool-hook" aria-hidden="true"></span>
+                <span class="tool-outline" aria-hidden="true"></span>
                 <span class="tool-tile">
-                  <img src="img/app-tuskql.png" alt="TuskQL" width="138" height="138">
+                  <img src="img/app-tuskql.png" alt="" width="94" height="94">
                 </span>
                 <span class="tool-name">TuskQL <span class="tool-status">· In progress</span></span>
-              </a>
+              </button>
             </li>
           </ul>
         </div>
       </div>
 
-      <p class="board-caption">Small Mac utilities by Alex Wait.</p>
+      <p class="board-caption">Small Mac utilities by Alex Wait. Click a tool to take it off the board.</p>
     </section>
 
     <section id="apps" class="apps-section" aria-label="App descriptions">
       <div class="container">
         <div class="apps-grid">
           <article id="paneshift" class="app-blurb">
-            <h2>PaneShift <span class="status-tag">· $2.99 once</span></h2>
+            <h2>
+              <button type="button" class="blurb-title-btn" data-tool="paneshift" aria-haspopup="dialog" aria-controls="tool-bench">PaneShift</button>
+              <span class="status-tag">· $2.99 once</span>
+            </h2>
             <p>
               Move and snap windows across monitors with five keyboard shortcuts.
               Cycles ½, ⅓, and ⅔ widths at the edge, supports configurable gaps, and runs completely sandboxed with zero network access.
             </p>
             <div class="app-links">
+              <button type="button" class="inspect-link" data-tool="paneshift" aria-haspopup="dialog" aria-controls="tool-bench">Inspect</button>
               <!-- TODO: replace with PaneShift Mac App Store URL -->
               <a href="#TODO-mas-paneshift">Mac App Store (Coming Soon) →</a>
               <a href="privacy.html#paneshift">Privacy<span class="visually-hidden"> for PaneShift</span></a>
@@ -98,12 +107,16 @@
           </article>
 
           <article id="pastedeck" class="app-blurb">
-            <h2>PasteDeck <span class="status-tag">· $14.99 once</span></h2>
+            <h2>
+              <button type="button" class="blurb-title-btn" data-tool="pastedeck" aria-haspopup="dialog" aria-controls="tool-bench">PasteDeck</button>
+              <span class="status-tag">· $14.99 once</span>
+            </h2>
             <p>
               A local clipboard shelf that opens with ⇧⌘V, indexes text inside screenshots with Apple Vision OCR, and includes a Paste Stack for sequential pasting.
               Stored locally in SQLite with zero third-party dependencies.
             </p>
             <div class="app-links">
+              <button type="button" class="inspect-link" data-tool="pastedeck" aria-haspopup="dialog" aria-controls="tool-bench">Inspect</button>
               <!-- TODO: replace with PasteDeck Mac App Store URL -->
               <a href="#TODO-mas-pastedeck">Mac App Store (Coming Soon) →</a>
               <a href="privacy.html#pastedeck">Privacy<span class="visually-hidden"> for PasteDeck</span></a>
@@ -111,22 +124,30 @@
           </article>
 
           <article id="shutterlock" class="app-blurb">
-            <h2>ShutterLock <span class="status-tag">· In progress</span></h2>
+            <h2>
+              <button type="button" class="blurb-title-btn" data-tool="shutterlock" aria-haspopup="dialog" aria-controls="tool-bench">ShutterLock</button>
+              <span class="status-tag">· In progress</span>
+            </h2>
             <p>
               Native macOS camera controls and GPU video tuning for UVC webcams and built-in Mac cameras.
             </p>
             <div class="app-links">
+              <button type="button" class="inspect-link" data-tool="shutterlock" aria-haspopup="dialog" aria-controls="tool-bench">Inspect</button>
               <!-- TODO: replace with ShutterLock Mac App Store URL -->
               <a href="#TODO-mas-shutterlock">Mac App Store (Coming Soon) →</a>
             </div>
           </article>
 
           <article id="tuskql" class="app-blurb">
-            <h2>TuskQL <span class="status-tag">· In progress</span></h2>
+            <h2>
+              <button type="button" class="blurb-title-btn" data-tool="tuskql" aria-haspopup="dialog" aria-controls="tool-bench">TuskQL</button>
+              <span class="status-tag">· In progress</span>
+            </h2>
             <p>
               A fast, native macOS PostgreSQL client with Keychain credentials, automatic query history, and streaming CSV and SQL exports.
             </p>
             <div class="app-links">
+              <button type="button" class="inspect-link" data-tool="tuskql" aria-haspopup="dialog" aria-controls="tool-bench">Inspect</button>
               <!-- TODO: replace with TuskQL Mac App Store URL -->
               <a href="#TODO-mas-tuskql">Mac App Store (Coming Soon) →</a>
             </div>
@@ -159,5 +180,39 @@
       </div>
     </section>
   </main>
+
+  <dialog id="tool-bench" class="tool-bench" closedby="any" aria-labelledby="bench-title">
+    <div class="bench-sheet">
+      <header class="bench-header">
+        <div class="bench-identity">
+          <img id="bench-icon" class="bench-icon" src="img/app-paneshift.png" alt="" width="56" height="56">
+          <div>
+            <div class="bench-title-row">
+              <h1 id="bench-title">PaneShift</h1>
+              <span id="bench-badge" class="bench-badge"></span>
+            </div>
+            <p id="bench-tagline" class="bench-tagline"></p>
+          </div>
+        </div>
+        <button type="button" class="bench-close" data-bench-close autofocus aria-label="Put back on pegboard">
+          <span aria-hidden="true">×</span>
+        </button>
+      </header>
+
+      <div class="bench-body">
+        <div id="bench-gallery" class="bench-gallery"></div>
+        <p id="bench-summary" class="bench-summary"></p>
+        <dl id="bench-specs" class="bench-specs"></dl>
+      </div>
+
+      <footer class="bench-footer">
+        <div class="bench-actions">
+          <a id="bench-store" class="bench-store-link" href="#TODO-mas-paneshift">Mac App Store (Coming Soon) →</a>
+          <a id="bench-privacy" class="bench-secondary-link" href="privacy.html">Privacy</a>
+        </div>
+        <button type="button" class="bench-putback" data-bench-close>Put back on board</button>
+      </footer>
+    </div>
+  </dialog>
 </body>
 </html>
