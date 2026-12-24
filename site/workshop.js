@@ -57,7 +57,7 @@ const TOOLS = {
     privacyHref: '',
   },
   tuskql: {
-    name: 'TuskQL',
+    name: 'TuskQL Postgres',
     badge: 'In progress · one-time for life',
     icon: 'img/app-tuskql.png',
     tagline: 'Fast, native macOS PostgreSQL client.',
