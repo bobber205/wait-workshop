@@ -1,0 +1,40 @@
+#!/usr/bin/env bash
+# Deploy site/ to Cloudflare Workers at https://wait-workshop.bobber205.workers.dev
+#   ./deploy            deploy live
+#   ./deploy --dry-run  package only (nothing uploaded)
+set -euo pipefail
+cd "$(dirname "$0")"
+ACCOUNT_ID=cd5dfe8f102af40dd24fa108fb53649e
+PROFILE=bobber205-workers
+URL=https://wait-workshop.bobber205.workers.dev
+
+TOKEN_FILE="${WAIT_WORKSHOP_CLOUDFLARE_TOKEN_FILE:-$PWD/.secrets/cloudflare-api-token}"
+if [[ ! -f "$TOKEN_FILE" && -f "$PWD/../wait-home/.secrets/cloudflare-api-token" ]]; then
+  TOKEN_FILE="$PWD/../wait-home/.secrets/cloudflare-api-token"
+fi
+
+if [[ -z "${CLOUDFLARE_API_TOKEN:-}" && -f "$TOKEN_FILE" ]]; then
+  CLOUDFLARE_API_TOKEN="$(< "$TOKEN_FILE")"
+  export CLOUDFLARE_API_TOKEN
+fi
+
+WRANGLER="$PWD/tools/release/node_modules/.bin/wrangler"
+if [[ ! -x "$WRANGLER" && -x "$PWD/../wait-home/tools/release/node_modules/.bin/wrangler" ]]; then
+  WRANGLER="$PWD/../wait-home/tools/release/node_modules/.bin/wrangler"
+fi
+
+if [[ ! -x "$WRANGLER" ]]; then
+  echo "→ Installing wrangler"
+  npm install --prefix tools/release --no-audit --no-fund --silent wrangler
+  WRANGLER="$PWD/tools/release/node_modules/.bin/wrangler"
+fi
+
+echo "→ Deploying Wait Workshop to Cloudflare Workers"
+args=(deploy --config wrangler.jsonc --message "$( (git log -1 --format="%h %s" 2>/dev/null || echo manual) | cut -c1-90)")
+[[ -n "${CLOUDFLARE_API_TOKEN:-}" ]] || args+=(--profile "$PROFILE")
+[[ "${1:-}" == "--dry-run" ]] && args+=(--dry-run)
+
+( cd tools/release && env -u CLOUDFLARE_API_KEY -u CLOUDFLARE_EMAIL \
+    CLOUDFLARE_ACCOUNT_ID=$ACCOUNT_ID "$WRANGLER" "${args[@]}" )
+
+[[ "${1:-}" == "--dry-run" ]] || { curl -fsS -o /dev/null "$URL" && echo "✓ Live at $URL"; }
