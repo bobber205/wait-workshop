@@ -7,12 +7,12 @@ const TOOLS = {
     summary:
       'Move and snap the front window across displays with five shortcuts. Hitting an edge cycles ½, ⅓, and ⅔ widths, with configurable window gaps and a fully sandboxed Mac App Store build.',
     screenshots: [],
-    screenshotNote: 'Screenshots coming soon — macOS Sequoia+',
+    screenshotNote: 'Screenshots coming soon — macOS 13 Ventura+',
     specs: [
       { label: 'Shortcuts', value: '⌃⌥ ← → ↑ ↓ C (customizable)' },
       { label: 'Edge sizing', value: 'Cycles ½, ⅓, and ⅔ widths' },
+      { label: 'Requirements', value: 'macOS 13 Ventura or later' },
       { label: 'Privacy', value: 'App Sandbox, zero network access' },
-      { label: 'Pricing', value: '$2.99 once on the Mac App Store' },
     ],
     storeHref: '#TODO-mas-paneshift',
     storeLabel: 'Mac App Store (Coming Soon) →',
@@ -26,12 +26,12 @@ const TOOLS = {
     summary:
       'Opens anywhere with ⇧⌘V, keeps a searchable history of text and screenshots, indexes text inside images using on-device Apple Vision OCR, and lets you queue items with Paste Stack.',
     screenshots: [],
-    screenshotNote: 'Screenshots coming soon — macOS Sequoia+',
+    screenshotNote: 'Screenshots coming soon — macOS 13 Ventura+',
     specs: [
       { label: 'Hotkey', value: '⇧⌘V global shelf' },
       { label: 'Image search', value: 'On-device Apple Vision OCR' },
       { label: 'Storage', value: 'Local SQLite, zero third-party deps' },
-      { label: 'Pricing', value: '$14.99 once on the Mac App Store' },
+      { label: 'Requirements', value: 'macOS 13 Ventura or later' },
     ],
     storeHref: '#TODO-mas-pastedeck',
     storeLabel: 'Mac App Store (Coming Soon) →',
@@ -49,7 +49,7 @@ const TOOLS = {
     specs: [
       { label: 'Cameras', value: 'UVC USB webcams & built-in Mac cameras' },
       { label: 'Processing', value: 'Native GPU video pipeline' },
-      { label: 'Status', value: 'In active development' },
+      { label: 'Requirements', value: 'macOS 14 Sonoma or later' },
       { label: 'Distribution', value: 'Mac App Store (planned)' },
     ],
     storeHref: '#TODO-mas-shutterlock',
@@ -69,7 +69,7 @@ const TOOLS = {
       { label: 'Credentials', value: 'macOS Keychain integration' },
       { label: 'History', value: 'Automatic local query log' },
       { label: 'Exports', value: 'Streaming CSV and SQL' },
-      { label: 'Distribution', value: 'Mac App Store (planned)' },
+      { label: 'Requirements', value: 'macOS 14 Sonoma or later' },
     ],
     storeHref: '#TODO-mas-tuskql',
     storeLabel: 'Mac App Store (Coming Soon) →',
