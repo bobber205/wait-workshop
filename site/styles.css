@@ -8,7 +8,7 @@
   --hole-highlight: rgb(255 255 255 / 0.06);
   --text: #eef1f6;
   --muted: #98a2b3;
-  --subtle: #6b7280;
+  --subtle: #8c96a6;
   --border: rgb(255 255 255 / 0.09);
   --border-strong: rgb(255 255 255 / 0.16);
   --accent: #60a5fa;
@@ -66,6 +66,16 @@ a {
 
 a:hover {
   color: var(--accent-hover);
+}
+
+kbd {
+  font-family: var(--font-mono);
+  font-size: 0.88em;
+  padding: 0.08em 0.35em;
+  border-radius: 5px;
+  background: rgb(255 255 255 / 0.07);
+  border: 1px solid var(--border-strong);
+  color: var(--text);
 }
 
 :where(a:any-link, button):focus-visible {
@@ -460,6 +470,19 @@ main {
   text-decoration: underline;
 }
 
+.store-placeholder,
+.bench-store-link[aria-disabled="true"] {
+  color: var(--muted);
+  font-weight: 500;
+  cursor: default;
+  text-decoration: none;
+}
+
+.bench-store-link[aria-disabled="true"]:hover {
+  color: var(--muted);
+  text-decoration: none;
+}
+
 /* Short "Who am I" Section */
 .about-section {
   padding-block: 2.5rem 3.5rem;
@@ -497,12 +520,14 @@ main {
 
 .about-links a {
   color: var(--muted);
-  text-decoration: none;
+  text-decoration: underline;
+  text-decoration-color: var(--border-strong);
+  text-underline-offset: 3px;
 }
 
 .about-links a:hover {
   color: var(--text);
-  text-decoration: underline;
+  text-decoration-color: currentColor;
 }
 
 /* Privacy Page */
@@ -667,7 +692,7 @@ dialog.tool-bench[open]:where(:not([data-closing]))::backdrop {
   gap: 0.55rem;
 }
 
-.bench-header h1 {
+.bench-header h2 {
   margin: 0;
   font-family: var(--font-display);
   font-size: 1.3rem;
@@ -696,13 +721,14 @@ dialog.tool-bench[open]:where(:not([data-closing]))::backdrop {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  inline-size: 32px;
-  block-size: 32px;
-  border-radius: 8px;
+  inline-size: 44px;
+  block-size: 44px;
+  margin: -6px -6px 0 0;
+  border-radius: 10px;
   border: 1px solid var(--border);
   background: rgb(255 255 255 / 0.04);
   color: var(--muted);
-  font-size: 1.25rem;
+  font-size: 1.35rem;
   line-height: 1;
   cursor: pointer;
   flex-shrink: 0;
