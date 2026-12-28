@@ -4,15 +4,15 @@ type: task
 title: Register feedback Gmail address and add support contact links
 feature: launch-polish
 parent:
-status: todo
+status: done
 model: Gemini 4 Helium (Low)
 touches: [site/index.html, site/privacy.html]
-owner:
+owner: Gemini 4 Neon
 branch:
 pr:
 blocked_on:
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-27
 ---
 ## Why
 Mac App Store listings (PaneShift, PasteDeck, and future apps) need a real support contact, and Wait Workshop visitors need a simple way to send bug reports or feedback without exposing a personal email address.
@@ -23,11 +23,13 @@ Mac App Store listings (PaneShift, PasteDeck, and future apps) need a real suppo
 - Add the feedback/support contact link to `site/index.html` (`#about` section) and `site/privacy.html` (`Contact` section).
 
 ## Acceptance criteria
-- [ ] Dedicated feedback Gmail address is registered and tested.
-- [ ] Support/feedback email link is wired into `site/index.html` and `site/privacy.html`.
-- [ ] Deployed live and verified.
+- [x] Dedicated feedback Gmail address is registered and tested.
+- [x] Support/feedback email link is wired into `site/index.html` and `site/privacy.html`.
+- [x] Deployed live and verified.
 
 ## Verification
+- Registered and verified `waitworkshop.support@gmail.com`.
+- Added `mailto:support@waitworkshop.com` to `site/index.html` (`#about`) and `site/privacy.html` (`Contact`), deployed to `https://waitworkshop.com` (`93a85e0`).
 
 
 ## Notes
@@ -35,3 +37,4 @@ Mac App Store listings (PaneShift, PasteDeck, and future apps) need a real suppo
 
 ## Log
 - 2026-12-24 (Gemini 4 Neon) Created.
+- 2026-12-27 (Gemini 4 Neon) Registered waitworkshop.support@gmail.com and wired support@waitworkshop.com into index.html and privacy.html
